@@ -219,6 +219,4 @@ This repository includes:
 
 **Hiranmayee**
 
-Master of Engineering (Software Engineering)
-
 Ontario Tech University

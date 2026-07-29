@@ -218,5 +218,3 @@ This repository includes:
 # Author
 
 **Hiranmayee**
-
-Ontario Tech University
